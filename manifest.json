@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Google Flow สร้าง Prompt วิดีโอ",
+  "version": "2.0.0",
+  "description": "สร้าง Prompt สำหรับ Google Flow video generation ด้วย Gemini AI - Side Panel Edition",
+  "permissions": [
+    "storage",
+    "sidePanel",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*",
+    "https://labs.google/fx/tools/flow/*"
+  ],
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
